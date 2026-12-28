@@ -18,7 +18,7 @@ Desenvolvedor **Back-end** focado em construir APIs e serviços com **Node.js** 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 **FERRAMENTAS**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)<br>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)<br>
 ![Visual Studio Code](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=visual-studio-code&logoColor=blue)
 
